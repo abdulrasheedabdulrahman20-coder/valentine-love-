@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Only You Can Open This ❤️</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: linear-gradient(to bottom, #ffd6e0, #ffb3c6);
+      font-family: 'Georgia', serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+      box-sizing: border-box;
+    }
+
+    .lock-screen, .letter {
+      background: rgba(255,255,255,0.95);
+      max-width: 500px;
+      width: 100%;
+      padding: 30px;
+      border-radius: 25px;
+      box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+      text-align: center;
+      display: none;
+    }
+
+    .lock-screen {
+      display: block;
+    }
+
+    h1 {
+      color: #ff4d6d;
+      margin-bottom: 15px;
+    }
+
+    p {
+      line-height: 1.8;
+      font-size: 16px;
+      color: #333;
+      margin-bottom: 20px;
+    }
+
+    input {
+      width: 80%;
+      padding: 12px;
+      border-radius: 30px;
+      border: 1px solid #ff4d6d;
+      outline: none;
+      text-align: center;
+      font-size: 16px;
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 30px;
+      background: #ff4d6d;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    .error {
+      color: red;
+      margin-top: 10px;
+      display: none;
+    }
+
+    .heart {
+      font-size: 30px;
+      margin: 15px 0;
+      animation: pulse 1.5s infinite;
+    }
+
+    .signature {
+      margin-top: 30px;
+      font-style: italic;
+      text-align: right;
+      color: #ff4d6d;
+      font-weight: bold;
+    }
+
+    .back-btn {
+      display: block;
+      text-align: center;
+      margin-top: 30px;
+      text-decoration: none;
+      color: #fff;
+      background: #ff4d6d;
+      padding: 12px;
+      border-radius: 30px;
+      font-weight: bold;
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.15); }
+      100% { transform: scale(1); }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- 🔐 LOCK SCREEN -->
+  <div class="lock-screen" id="lockScreen">
+    <h1>🔐 Locked With Love</h1>
+    <p>
+      This letter is only for one heart.<br>
+      Type your name to unlock it ❤️
+    </p>
+
+    <input type="text" id="nameInput" placeholder="Enter your name">
+    <br>
+    <button onclick="unlockLetter()">Unlock ❤️</button>
+
+    <div class="error" id="errorMsg">
+      That name doesn’t unlock my heart 💔
+    </div>
+  </div>
+
+  <!-- 💌 LOVE LETTER -->
+  <div class="letter" id="loveLetter">
+    <h1>My Love ❤️</h1>
+
+    <p>
+      If you are reading this, it means you unlocked my heart —
+      just like you did in real life.
+    </p>
+it means you reached the end of something I made
+      with all my heart. I didn’t create this to impress you — I created it to
+      tell you the truth I carry inside me every day.
+    </p>
+
+    <p>
+      You are not just someone I love… you are my peace, my safe place, and my
+      favorite thought when the world gets loud. Loving you feels natural,
+      effortless, and right.
+    </p>
+
+    <p>
+      I promise you honesty, loyalty, patience, and love — even on days when
+      words fail me. I promise to choose you, not just when it’s easy, but when
+      it matters most.
+    </p>
+
+    <div class="heart">❤️</div>
+
+    <p>
+      You are my peace, my happiness, and my safe place.
+      Loving you is my favorite thing to do.
+    </p>
+
+    <p>
+      I promise to choose you — today, tomorrow,
+      and every day my heart beats.
+    </p>
+
+    <div class="heart">❤️</div>
+
+    <p>
+      This letter exists because you exist.
+      And my heart belongs where you are.
+    </p>
+
+    <div class="signature">
+      Always yours,<br>
+      <span>RAYMOND</span>
+    </div>
+
+    <a href="index.html" class="back-btn">⬅ Back to Us</a>
+  </div>
+
+  <script>
+    function unlockLetter() {
+      const correctName = "DERA"; // 👈 CHANGE THIS
+      const input = document.getElementById("nameInput").value.trim();
+
+      if (input.toLowerCase() === correctName.toLowerCase()) {
+        document.getElementById("lockScreen").style.display = "none";
+        document.getElementById("loveLetter").style.display = "block";
+      } else {
+        document.getElementById("errorMsg").style.display = "block";
+      }
+    }
+  </script>
+
+</body>
+</html>

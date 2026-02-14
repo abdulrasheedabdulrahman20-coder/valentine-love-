@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>One Question ❤️</title>
+
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #ff758c, #ff7eb3);
+      font-family: Arial, sans-serif;
+    }
+
+    .box {
+      background: rgba(255, 255, 255, 0.25);
+      padding: 30px;
+      border-radius: 20px;
+      text-align: center;
+      width: 320px;
+      box-shadow: 0 20px 40px rgba(0, 0_attachment: 0.25);
+    }
+
+    h2 {
+      color: #fff;
+      margin-bottom: 20px;
+    }
+
+    button {
+      width: 100%;
+      padding: 14px;
+      margin: 10px 0;
+      border: none;
+      border-radius: 30px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .yes {
+      background: #fff;
+      color: #ff4d79;
+    }
+
+    .no {
+      background: transparent;
+      border: 2px solid #fff;
+      color: #fff;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="box">
+    <h2>
+      Do you love me the same way I love you…<br>
+      or even more? 💕
+    </h2>
+
+    <button class="yes" onclick="yesAnswer()">YES ❤️</button>
+    <button class="no" onclick="noAnswer()">NO 💔</button>
+  </div>
+
+  <script>
+    function yesAnswer() {
+      window.location.href = "yes.html";
+    }
+
+    function noAnswer() {
+      alert("Hmm 😌 I’ll make you love me even more 💕");
+    }
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For My Other Half ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="card">
+    <img src="dera.jpg" class="profile">
+
+    <h1>Happy Valentine’s Day</h1>
+    <div class="heart">❤️</div>
+
+    <p><b>Dear Dera 💕</b></p>
+    <p>
+      My one and only <i>Other Half</i> 😘<br>
+      This website is made just for you.<br>
+      I love you always 🌹
+    </p>
+
+    <a href="#" class="btn" onclick="playSong()">Play Our Song 🎵</a>
+    <a href="love.html" class="btn">Question 💌</a>
+
+    <!-- Gift -->
+    <div class="gift-btn" onclick="location.href='love-letter.html'">🎁</div>
+
+    <audio id="song" src="song.mp3"></audio>
+  </div>
+<script>
+function playSong() {
+  document.getElementById("song").play();
+}
+</script>
+<audio id="song" src="song.mp3" loop></audio>
+<script src="main.js"></script>
+</body>
